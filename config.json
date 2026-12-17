@@ -1,0 +1,39 @@
+{
+  "columns": {
+    "sample": [
+      "样品",
+      "sample",
+      "名称",
+      "编号",
+      "name"
+    ],
+    "mw": [
+      "分子量",
+      "mw",
+      "mw_mol",
+      "分子质量",
+      "molecular_weight"
+    ],
+    "conc": [
+      "浓度",
+      "conc",
+      "concentration"
+    ],
+    "unit": [
+      "单位",
+      "unit",
+      "units"
+    ]
+  },
+  "units": {
+    "mmol/L": 1.0,
+    "mM": 1.0,
+    "mol/L": 1000.0,
+    "M": 1000.0,
+    "mol·L⁻¹": 1000.0,
+    "mol/L-1": 1000.0,
+    "umol/L": 0.001,
+    "μmol/L": 0.001
+  },
+  "default_unit": "mmol/L"
+}

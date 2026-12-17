@@ -1,0 +1,8 @@
+# 运行产物
+out_*.csv
+errors.csv
+run.log
+
+# Python 缓存
+__pycache__/
+*.pyc
